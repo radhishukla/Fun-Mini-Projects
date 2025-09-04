@@ -21,3 +21,13 @@ Conditionals - To decide what to do: Calculation, History, Clear.
 File Handling - To save/load/clear history in a .txt file.
 Loops (while) - To keep the program running until user exits.
 Basic Math -  For calculator operations: + _ * /.
+
+# Project - 3 Password Guessing Game
+
+Concept - How it is used?
+
+Loops - Keep asking until correct guess.
+Strings - Comparing user input to password.
+Conditionals - Check if guess is correct, give hints.
+Variables - Count attempts, store guesses.
+Lists - For word banks, if you want random words.
